@@ -1,0 +1,72 @@
+.principlesSection {
+  padding: var(--space-16) 0;
+  position: relative;
+  background: linear-gradient(180deg, rgba(5, 7, 11, 0) 0%, rgba(10, 14, 23, 0.4) 50%, rgba(5, 7, 11, 0) 100%);
+}
+
+.principlesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .principlesGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.principleCard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: var(--space-4);
+  padding: var(--space-8);
+}
+
+.iconWrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 240, 255, 0.06);
+  border: 1px solid rgba(0, 240, 255, 0.2);
+  color: var(--color-accent-cyan);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.1);
+  margin-bottom: var(--space-2);
+}
+
+.iconWrapperMagenta {
+  background: rgba(217, 70, 239, 0.06);
+  border-color: rgba(217, 70, 239, 0.25);
+  color: var(--color-accent-magenta-light);
+  box-shadow: 0 0 15px rgba(217, 70, 239, 0.1);
+}
+
+.cardTitle {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  line-height: var(--line-height-heading);
+}
+
+.cardQuote {
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-xs);
+  color: var(--color-accent-cyan);
+  letter-spacing: var(--letter-spacing-wide);
+}
+
+.cardQuoteMagenta {
+  color: var(--color-accent-magenta-light);
+}
+
+.cardDescription {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+  margin-top: auto;
+}

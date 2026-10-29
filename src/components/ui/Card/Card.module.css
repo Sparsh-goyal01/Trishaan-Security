@@ -1,0 +1,82 @@
+.card {
+  position: relative;
+  background: var(--color-bg-surface-glass);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  transition: all var(--duration-normal) var(--ease-standard);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  overflow: hidden;
+}
+
+/* Variants */
+.glass {
+  background: rgba(10, 14, 23, 0.7);
+  border-color: rgba(148, 163, 184, 0.12);
+}
+
+.gradient {
+  background: linear-gradient(180deg, rgba(16, 22, 35, 0.75) 0%, rgba(8, 11, 18, 0.9) 100%);
+  border-color: rgba(148, 163, 184, 0.15);
+}
+
+.glowCyan {
+  box-shadow: 0 0 30px rgba(0, 240, 255, 0.05);
+  border-color: rgba(0, 240, 255, 0.2);
+}
+
+.glowMagenta {
+  box-shadow: 0 0 30px rgba(217, 70, 239, 0.05);
+  border-color: rgba(217, 70, 239, 0.2);
+}
+
+/* Interactive Hover States */
+.interactive {
+  cursor: pointer;
+}
+
+.interactive:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-border-glow);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5), 0 0 25px rgba(0, 240, 255, 0.18);
+}
+
+.interactive.glowMagenta:hover {
+  border-color: var(--color-border-magenta-glow);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5), 0 0 25px rgba(217, 70, 239, 0.18);
+}
+
+/* Futuristic Cyber Corner Notch Accents */
+.cornerTopLeft {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 12px;
+  height: 12px;
+  border-top: 2px solid var(--color-accent-cyan);
+  border-left: 2px solid var(--color-accent-cyan);
+  border-top-left-radius: var(--radius-lg);
+  opacity: 0.6;
+  pointer-events: none;
+  transition: opacity var(--duration-fast) var(--ease-standard);
+}
+
+.cornerBottomRight {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 12px;
+  height: 12px;
+  border-bottom: 2px solid var(--color-accent-magenta);
+  border-right: 2px solid var(--color-accent-magenta);
+  border-bottom-right-radius: var(--radius-lg);
+  opacity: 0.4;
+  pointer-events: none;
+  transition: opacity var(--duration-fast) var(--ease-standard);
+}
+
+.card:hover .cornerTopLeft,
+.card:hover .cornerBottomRight {
+  opacity: 1;
+}

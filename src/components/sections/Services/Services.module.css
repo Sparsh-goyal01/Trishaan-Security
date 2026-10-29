@@ -1,0 +1,93 @@
+.servicesSection {
+  padding: var(--space-20) 0;
+  position: relative;
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+
+@media (min-width: 860px) {
+  .servicesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.serviceCard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: var(--space-8);
+  gap: var(--space-6);
+  justify-content: space-between;
+}
+
+.cardTop {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.iconBox {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 240, 255, 0.08);
+  border: 1px solid rgba(0, 240, 255, 0.25);
+  color: var(--color-accent-cyan);
+  box-shadow: 0 0 16px rgba(0, 240, 255, 0.15);
+  transition: all var(--duration-fast) var(--ease-standard);
+}
+
+.serviceCard:hover .iconBox {
+  transform: scale(1.05);
+  box-shadow: var(--glow-cyan-sm);
+  border-color: var(--color-accent-cyan);
+}
+
+.iconBoxMagenta {
+  background: rgba(217, 70, 239, 0.08);
+  border-color: rgba(217, 70, 239, 0.25);
+  color: var(--color-accent-magenta-light);
+  box-shadow: 0 0 16px rgba(217, 70, 239, 0.15);
+}
+
+.serviceCard:hover .iconBoxMagenta {
+  border-color: var(--color-accent-magenta);
+  box-shadow: var(--glow-magenta-sm);
+}
+
+.serviceTitle {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: var(--line-height-heading);
+}
+
+.serviceSummary {
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+}
+
+.cardBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-border-subtle);
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}

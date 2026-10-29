@@ -1,0 +1,52 @@
+.closingSection {
+  padding: var(--space-20) 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.closingCard {
+  position: relative;
+  border-radius: var(--radius-xl);
+  padding: var(--space-12) var(--space-6);
+  background: radial-gradient(circle at 50% 0%, rgba(0, 240, 255, 0.12) 0%, rgba(217, 70, 239, 0.08) 50%, rgba(10, 14, 23, 0.95) 100%);
+  border: 1px solid rgba(0, 240, 255, 0.3);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 240, 255, 0.15);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-6);
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .closingCard {
+    padding: var(--space-16) var(--space-12);
+  }
+}
+
+.headline {
+  font-family: var(--font-family-display);
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--letter-spacing-tighter);
+  max-width: 820px;
+}
+
+.subheading {
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+  max-width: 640px;
+}
+
+.actionRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  justify-content: center;
+  padding-top: var(--space-4);
+}

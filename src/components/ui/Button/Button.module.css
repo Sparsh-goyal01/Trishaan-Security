@@ -1,0 +1,117 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-family-sans);
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  transition: all var(--duration-fast) var(--ease-standard);
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Sizes */
+.sm {
+  padding: 0.45rem 0.9rem;
+  font-size: var(--font-size-xs);
+  letter-spacing: var(--letter-spacing-wide);
+}
+
+.md {
+  padding: 0.7rem 1.4rem;
+  font-size: var(--font-size-sm);
+}
+
+.lg {
+  padding: 0.9rem 2rem;
+  font-size: var(--font-size-base);
+}
+
+/* Primary Cyan Variant */
+.primary {
+  background: var(--color-accent-cyan);
+  color: var(--color-bg-base);
+  border: 1px solid var(--color-accent-cyan);
+  font-weight: 700;
+  box-shadow: 0 0 12px rgba(0, 240, 255, 0.25);
+}
+
+.primary:hover {
+  background: #22f3ff;
+  box-shadow: 0 0 24px rgba(0, 240, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+.primary:active {
+  transform: translateY(0);
+}
+
+/* Secondary Violet/Magenta Variant */
+.secondary {
+  background: var(--color-bg-surface-elevated);
+  color: var(--color-text-primary);
+  border: 1px solid rgba(217, 70, 239, 0.4);
+  box-shadow: 0 0 10px rgba(217, 70, 239, 0.15);
+}
+
+.secondary:hover {
+  border-color: var(--color-accent-magenta);
+  background: rgba(217, 70, 239, 0.1);
+  box-shadow: 0 0 20px rgba(217, 70, 239, 0.35);
+  transform: translateY(-2px);
+  color: #ffffff;
+}
+
+.secondary:active {
+  transform: translateY(0);
+}
+
+/* Outline / Ghost Variant */
+.outline {
+  background: transparent;
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border-medium);
+}
+
+.outline:hover {
+  border-color: var(--color-accent-cyan);
+  background: rgba(0, 240, 255, 0.05);
+  color: var(--color-accent-cyan);
+  box-shadow: 0 0 14px rgba(0, 240, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Ghost Minimal Variant */
+.ghost {
+  background: transparent;
+  color: var(--color-text-secondary);
+  border: 1px solid transparent;
+}
+
+.ghost:hover {
+  color: var(--color-text-primary);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.button:hover .iconRight {
+  transform: translateX(3px);
+}
