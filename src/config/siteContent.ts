@@ -153,10 +153,10 @@ export const siteConfig: SiteConfiguration = {
     // Set these values when verified official contact details are provided.
     // When left as null, the site gracefully hides the respective channel UI.
     // --------------------------------------------------------------------------
-    email: "trishaanSecurity@gmail.com",
+    email: "trishaansecurity@gmail.com",
     phone: "+91 8769312344",
     whatsapp: "918769312344",
-    officeAddress: "Near Science Point",
+    officeAddress: "Near Maharana Pratap circle",
     cityRegion: "Kishangarh, Ajmer, Rajasthan",
     businessHours: null,
     linkedinUrl: null,

@@ -20,27 +20,33 @@ export const CyberShieldVisual: React.FC = () => {
       >
         <defs>
           <linearGradient id="shieldBorderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#00F0FF" />
-            <stop offset="45%" stopColor="#8B5CF6" />
-            <stop offset="100%" stopColor="#D946EF" />
+            <stop offset="0%" stopColor="#93B0FF" stopOpacity="0.85" />
+            <stop offset="50%" stopColor="#3B82F6" stopOpacity="0.7" />
+            <stop offset="100%" stopColor="#38BDF8" stopOpacity="0.75" />
           </linearGradient>
 
           <linearGradient id="gridGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#00F0FF" stopOpacity="0.1" />
-            <stop offset="50%" stopColor="#8B5CF6" stopOpacity="0.4" />
-            <stop offset="100%" stopColor="#D946EF" stopOpacity="0.1" />
+            <stop offset="0%" stopColor="#6E8CFF" stopOpacity="0.1" />
+            <stop offset="50%" stopColor="#3B82F6" stopOpacity="0.32" />
+            <stop offset="100%" stopColor="#38BDF8" stopOpacity="0.1" />
           </linearGradient>
 
           <radialGradient id="coreCenterGlow" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#00F0FF" stopOpacity="0.9" />
-            <stop offset="40%" stopColor="#8B5CF6" stopOpacity="0.4" />
-            <stop offset="100%" stopColor="#05070B" stopOpacity="0" />
+            <stop offset="0%" stopColor="#3B82F6" stopOpacity="0.38" />
+            <stop offset="50%" stopColor="#1800AD" stopOpacity="0.22" />
+            <stop offset="100%" stopColor="#040510" stopOpacity="0" />
           </radialGradient>
 
           <filter id="vectorGlow" x="-20%" y="-20%" width="140%" height="140%">
-            <feGaussianBlur stdDeviation="6" result="blur" />
+            <feGaussianBlur stdDeviation="3" result="blur" />
+            <feColorMatrix
+              in="blur"
+              type="matrix"
+              values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.3 0"
+              result="softBlur"
+            />
             <feMerge>
-              <feMergeNode in="blur" />
+              <feMergeNode in="softBlur" />
               <feMergeNode in="SourceGraphic" />
             </feMerge>
           </filter>
@@ -52,7 +58,7 @@ export const CyberShieldVisual: React.FC = () => {
             cx="250"
             cy="250"
             r="215"
-            stroke="rgba(0, 240, 255, 0.18)"
+            stroke="rgba(110, 140, 255, 0.24)"
             strokeWidth="1.5"
             strokeDasharray="8 12"
           />
@@ -60,7 +66,7 @@ export const CyberShieldVisual: React.FC = () => {
             cx="250"
             cy="250"
             r="230"
-            stroke="rgba(148, 163, 184, 0.1)"
+            stroke="rgba(165, 176, 214, 0.12)"
             strokeWidth="1"
             strokeDasharray="2 18"
           />
@@ -71,14 +77,14 @@ export const CyberShieldVisual: React.FC = () => {
             cx="250"
             cy="250"
             r="195"
-            stroke="rgba(217, 70, 239, 0.2)"
+            stroke="rgba(56, 189, 248, 0.22)"
             strokeWidth="1.5"
             strokeDasharray="16 20"
           />
-          <circle cx="250" cy="55" r="3" fill="#00F0FF" />
-          <circle cx="250" cy="445" r="3" fill="#D946EF" />
-          <circle cx="55" cy="250" r="3" fill="#00F0FF" />
-          <circle cx="445" cy="250" r="3" fill="#D946EF" />
+          <circle cx="250" cy="55" r="3" fill="#93B0FF" />
+          <circle cx="250" cy="445" r="3" fill="#38BDF8" />
+          <circle cx="55" cy="250" r="3" fill="#93B0FF" />
+          <circle cx="445" cy="250" r="3" fill="#38BDF8" />
         </g>
 
         {/* Isometric / Wireframe Polygonal Background Lattice */}
@@ -88,9 +94,9 @@ export const CyberShieldVisual: React.FC = () => {
           strokeWidth="1.5"
           fill="none"
         />
-        <line x1="250" y1="80" x2="250" y2="380" stroke="rgba(0, 240, 255, 0.15)" strokeWidth="1" />
-        <line x1="120" y1="155" x2="380" y2="305" stroke="rgba(139, 92, 246, 0.15)" strokeWidth="1" />
-        <line x1="120" y1="305" x2="380" y2="155" stroke="rgba(139, 92, 246, 0.15)" strokeWidth="1" />
+        <line x1="250" y1="80" x2="250" y2="380" stroke="rgba(110, 140, 255, 0.18)" strokeWidth="1" />
+        <line x1="120" y1="155" x2="380" y2="305" stroke="rgba(79, 107, 255, 0.18)" strokeWidth="1" />
+        <line x1="120" y1="305" x2="380" y2="155" stroke="rgba(79, 107, 255, 0.18)" strokeWidth="1" />
 
         {/* Main Geometric Shield Silhouette */}
         <path
@@ -101,9 +107,9 @@ export const CyberShieldVisual: React.FC = () => {
              C180 420 95 345 95 240
              V85
              C95 85 200 60 250 60 Z"
-          fill="rgba(10, 14, 23, 0.75)"
+          fill="rgba(10, 15, 38, 0.78)"
           stroke="url(#shieldBorderGrad)"
-          strokeWidth="3.5"
+          strokeWidth="2.5"
           filter="url(#vectorGlow)"
         />
 
@@ -116,28 +122,47 @@ export const CyberShieldVisual: React.FC = () => {
              C195 375 130 315 130 235
              V120
              L250 95 Z"
-          fill="rgba(16, 22, 35, 0.4)"
-          stroke="rgba(0, 240, 255, 0.3)"
-          strokeWidth="1.5"
+          fill="rgba(15, 23, 42, 0.45)"
+          stroke="rgba(148, 163, 184, 0.22)"
+          strokeWidth="1.25"
         />
 
-        {/* Cyber Core Node (Pulsing Diamond & Center Light) */}
+        {/* Biometric Fingerprint Core (Echoing the Trishaan Security Emblem) */}
         <g className={styles.corePulse}>
-          <circle cx="250" cy="245" r="50" fill="url(#coreCenterGlow)" />
-          {/* Central Security Diamond */}
-          <path
-            d="M250 190 L295 245 L250 300 L205 245 Z"
-            stroke="#00F0FF"
-            strokeWidth="2.5"
-            fill="rgba(0, 240, 255, 0.15)"
+          <circle cx="250" cy="245" r="78" fill="url(#coreCenterGlow)" />
+          <circle cx="242" cy="264" r="10" stroke="#FFFFFF" strokeWidth="2.2" fill="none" />
+          <circle cx="242" cy="264" r="21" stroke="#FFFFFF" strokeWidth="2.2" fill="none" />
+          <circle
+            cx="244"
+            cy="262"
+            r="32"
+            stroke="#FFFFFF"
+            strokeWidth="2.2"
+            strokeDasharray="152 46"
+            strokeLinecap="round"
+            fill="none"
           />
           <path
-            d="M250 210 L275 245 L250 280 L225 245 Z"
-            stroke="#D946EF"
+            d="M214 236 C222 214, 245 204, 268 212 C288 220, 298 242, 292 266"
+            stroke="#E0E7FF"
+            strokeWidth="2.2"
+            strokeLinecap="round"
+            fill="none"
+          />
+          <path
+            d="M220 212 C236 196, 264 195, 282 210 C297 222, 305 239, 303 259"
+            stroke="#93B0FF"
+            strokeWidth="2.2"
+            strokeLinecap="round"
+            fill="none"
+          />
+          <path
+            d="M232 194 C249 186, 272 189, 286 202"
+            stroke="#38BDF8"
             strokeWidth="2"
-            fill="rgba(217, 70, 239, 0.25)"
+            strokeLinecap="round"
+            fill="none"
           />
-          <circle cx="250" cy="245" r="5" fill="#FFFFFF" />
         </g>
       </svg>
 

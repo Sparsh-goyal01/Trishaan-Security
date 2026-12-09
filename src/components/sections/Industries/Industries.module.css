@@ -1,7 +1,7 @@
 .industriesSection {
   padding: var(--space-20) 0;
   position: relative;
-  background: linear-gradient(180deg, rgba(10, 14, 23, 0.4) 0%, rgba(5, 7, 11, 0.6) 100%);
+  background: linear-gradient(180deg, rgba(8, 10, 28, 0.42) 0%, rgba(4, 5, 16, 0.65) 100%);
 }
 
 .industriesGrid {
@@ -52,8 +52,8 @@
 
 .industryCard:hover .iconWrapper {
   border-color: var(--color-accent-cyan);
-  background: rgba(0, 240, 255, 0.08);
-  box-shadow: 0 0 12px rgba(0, 240, 255, 0.2);
+  background: rgba(79, 107, 255, 0.12);
+  box-shadow: 0 0 14px rgba(79, 107, 255, 0.25);
 }
 
 .industryTitle {

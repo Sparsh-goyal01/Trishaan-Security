@@ -33,14 +33,21 @@ body {
 
 /* Headings Base */
 h1,
-h2,
+h2 {
+  font-family: var(--font-family-display);
+  color: var(--color-text-primary);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+
 h3,
 h4,
 h5,
 h6 {
   font-family: var(--font-family-display);
   color: var(--color-text-primary);
-  line-height: var(--line-height-heading);
+  line-height: var(--line-height-snug);
   letter-spacing: var(--letter-spacing-tight);
   font-weight: 700;
 }
@@ -84,12 +91,12 @@ ol {
 
 /* Text Selection */
 ::selection {
-  background-color: rgba(0, 240, 255, 0.3);
+  background-color: rgba(47, 29, 255, 0.45);
   color: #ffffff;
 }
 
 ::-moz-selection {
-  background-color: rgba(0, 240, 255, 0.3);
+  background-color: rgba(47, 29, 255, 0.45);
   color: #ffffff;
 }
 

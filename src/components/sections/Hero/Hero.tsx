@@ -10,8 +10,23 @@ import { ArrowRight, ShieldCheck } from "lucide-react";
 export const Hero: React.FC = () => {
   return (
     <section className={styles.heroSection} aria-label="Hero Introduction">
-      <Container>
-        <div className={styles.heroGrid}>
+      {/* Architectural Background Watermark */}
+      <div className={styles.watermarkLayer} aria-hidden="true">
+        <div
+          className={styles.watermarkLockup}
+          style={{
+            WebkitTextStroke: "1.25px rgba(96, 165, 250, 0.22)",
+            paintOrder: "stroke fill",
+          }}
+        >
+          <span className={styles.watermarkDevanagari}>त्रि</span>
+          <span className={styles.watermarkLatin}>SHAAN</span>
+        </div>
+      </div>
+
+      <div className={styles.heroForeground}>
+        <Container>
+          <div className={styles.heroGrid}>
           <div className={styles.heroContent}>
             <div className={styles.eyebrowRow}>
               <Badge variant="cyan" hasDot>
@@ -59,11 +74,12 @@ export const Hero: React.FC = () => {
           </div>
 
           {/* Central Cyber Shield Visual */}
-          <div aria-label="Trishaan Security Core Visual">
+          <div aria-label="Trishaan Security Core Visual" className={styles.heroShieldWrap}>
             <CyberShieldVisual />
           </div>
         </div>
-      </Container>
+        </Container>
+      </div>
     </section>
   );
 };

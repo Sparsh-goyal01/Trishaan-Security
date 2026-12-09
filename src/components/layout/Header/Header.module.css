@@ -3,31 +3,32 @@
   top: 0;
   left: 0;
   width: 100%;
+  padding: 0.9rem 0;
   z-index: var(--z-header);
   transition: all var(--duration-normal) var(--ease-standard);
-  border-bottom: 1px solid transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 .scrolled {
-  background: rgba(5, 7, 11, 0.85);
+  background: rgba(4, 5, 16, 0.88);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--color-border-subtle);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
 .inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: var(--header-height);
+  min-height: 44px;
 }
 
 /* Brand Wordmark Treatment */
 .brand {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
+  gap: 0.875rem;
   text-decoration: none;
   color: var(--color-text-primary);
   user-select: none;
@@ -36,54 +37,75 @@
 .brandLogo {
   width: 36px;
   height: 36px;
+  padding: 5px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: radial-gradient(circle, rgba(0, 240, 255, 0.15) 0%, rgba(139, 92, 246, 0.05) 70%);
-  border: 1px solid rgba(0, 240, 255, 0.35);
+  background: radial-gradient(circle, rgba(47, 29, 255, 0.34) 0%, rgba(24, 0, 173, 0.14) 75%);
+  border: 1px solid rgba(110, 140, 255, 0.38);
   border-radius: var(--radius-sm);
-  box-shadow: 0 0 12px rgba(0, 240, 255, 0.2);
+  box-shadow: 0 0 14px rgba(24, 0, 173, 0.35);
+  overflow: hidden;
+  flex-shrink: 0;
   transition: all var(--duration-fast) var(--ease-standard);
 }
 
 .brand:hover .brandLogo {
-  border-color: var(--color-accent-cyan);
-  box-shadow: 0 0 18px rgba(0, 240, 255, 0.4);
+  border-color: var(--color-accent-cyan-light);
+  box-shadow: 0 0 20px rgba(79, 107, 255, 0.48);
   transform: scale(1.04);
 }
 
-.brandIconSvg {
-  width: 22px;
-  height: 22px;
+.brandLogoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .brandText {
   display: flex;
   flex-direction: column;
+  gap: 0;
 }
 
 .brandName {
-  font-family: var(--font-family-display);
-  font-size: var(--font-size-md);
-  font-weight: 800;
-  letter-spacing: -0.01em;
-  color: #ffffff;
   display: flex;
-  align-items: center;
-  gap: 4px;
+  align-items: baseline;
+  gap: 0.45rem;
+  line-height: 1.1;
+}
+
+.brandNamePrimary {
+  font-family: var(--font-family-logotype);
+  font-size: 20px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  background: linear-gradient(to bottom, #ffffff 0%, #f1f5f9 50%, #94a3b8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
 }
 
 .brandNameAccent {
-  color: var(--color-accent-cyan);
+  font-family: var(--font-family-logotype);
+  font-size: 19px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: #60a5fa;
 }
 
 .brandSub {
   font-family: var(--font-family-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.25em;
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.26em;
   text-transform: uppercase;
-  color: var(--color-accent-magenta-light);
-  font-weight: 600;
+  color: #94a3b8;
+  margin-top: 2px;
 }
 
 /* Desktop Navigation */
@@ -169,7 +191,7 @@
 .mobileOverlay {
   position: fixed;
   inset: 0;
-  background: rgba(5, 7, 11, 0.8);
+  background: rgba(4, 5, 16, 0.82);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   z-index: var(--z-modal);
@@ -232,7 +254,7 @@
 }
 
 .mobileNavLink:hover {
-  background: rgba(0, 240, 255, 0.06);
+  background: rgba(79, 107, 255, 0.1);
   border-left-color: var(--color-accent-cyan);
 }
 

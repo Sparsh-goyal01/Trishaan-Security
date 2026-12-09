@@ -55,31 +55,18 @@ export const Header: React.FC = () => {
           {/* Trishaan Security Wordmark Treatment */}
           <a href="#main-content" className={styles.brand} aria-label="Trishaan Security Home">
             <div className={styles.brandLogo} aria-hidden="true">
-              <svg
-                viewBox="0 0 64 64"
-                className={styles.brandIconSvg}
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M32 6L52 14.5V29C52 41 43.5 51.5 32 55C20.5 51.5 12 41 12 29V14.5L32 6Z"
-                  stroke="#00F0FF"
-                  strokeWidth="3.5"
-                  strokeLinejoin="round"
-                />
-                <path
-                  d="M32 20L40 29L32 40L24 29L32 20Z"
-                  stroke="#D946EF"
-                  strokeWidth="2.5"
-                  fill="rgba(217, 70, 239, 0.2)"
-                />
-              </svg>
+              <img
+                src="/trishaan-mark.png"
+                alt=""
+                className={styles.brandLogoImg}
+              />
             </div>
             <div className={styles.brandText}>
               <span className={styles.brandName}>
-                TRISHAAN <span className={styles.brandNameAccent}>SECURITY</span>
+                <span className={styles.brandNamePrimary}>TRISHAAN</span>
+                <span className={styles.brandNameAccent}>SECURITY</span>
               </span>
-              <span className={styles.brandSub}>CYBER DEFENSE</span>
+              <span className={styles.brandSub}>SECURE WHAT MATTERS.</span>
             </div>
           </a>
 
@@ -136,11 +123,21 @@ export const Header: React.FC = () => {
         aria-modal="true"
       >
         <div className={styles.mobileDrawerHeader}>
-          <div className={styles.brandText}>
-            <span className={styles.brandName}>
-              TRISHAAN <span className={styles.brandNameAccent}>SECURITY</span>
-            </span>
-            <span className={styles.brandSub}>NAVIGATION</span>
+          <div className={styles.brand}>
+            <div className={styles.brandLogo} aria-hidden="true">
+              <img
+                src="/trishaan-mark.png"
+                alt=""
+                className={styles.brandLogoImg}
+              />
+            </div>
+            <div className={styles.brandText}>
+              <span className={styles.brandName}>
+                <span className={styles.brandNamePrimary}>TRISHAAN</span>
+                <span className={styles.brandNameAccent}>SECURITY</span>
+              </span>
+              <span className={styles.brandSub}>NAVIGATION</span>
+            </div>
           </div>
           <button
             type="button"

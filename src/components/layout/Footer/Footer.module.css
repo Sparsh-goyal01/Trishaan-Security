@@ -1,6 +1,6 @@
 .footer {
   border-top: 1px solid var(--color-border-subtle);
-  background: rgba(5, 7, 11, 0.95);
+  background: rgba(4, 5, 16, 0.96);
   padding: var(--space-16) 0 var(--space-8);
   margin-top: var(--space-20);
   position: relative;
@@ -37,18 +37,74 @@
 .brandHeader {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--space-4);
+}
+
+.brandLogo {
+  width: 48px;
+  height: 48px;
+  padding: 7px;
+  border-radius: var(--radius-md);
+  background: radial-gradient(circle, rgba(47, 29, 255, 0.34) 0%, rgba(24, 0, 173, 0.14) 75%);
+  border: 1px solid rgba(110, 140, 255, 0.38);
+  box-shadow: 0 0 16px rgba(24, 0, 173, 0.35);
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brandLogoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.brandTitleGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
 }
 
 .brandName {
-  font-family: var(--font-family-display);
-  font-size: var(--font-size-xl);
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  line-height: 1.15;
+}
+
+.brandNamePrimary {
+  font-family: var(--font-family-logotype);
+  font-size: 1.35rem;
   font-weight: 800;
-  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  background: linear-gradient(to bottom, #ffffff 0%, #f1f5f9 50%, #94a3b8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
 }
 
 .brandNameAccent {
-  color: var(--color-accent-cyan);
+  font-family: var(--font-family-logotype);
+  font-size: 1.28rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: #60a5fa;
+}
+
+.brandMotto {
+  font-family: var(--font-family-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin-top: 3px;
 }
 
 .brandTagline {
@@ -71,11 +127,11 @@
 
 .groupTitle {
   font-family: var(--font-family-mono);
-  font-size: var(--font-size-xs);
+  font-size: 0.75rem;
   text-transform: uppercase;
-  letter-spacing: var(--letter-spacing-wider);
+  letter-spacing: 0.08em;
   color: var(--color-accent-cyan);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .linksList {

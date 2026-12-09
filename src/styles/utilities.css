@@ -20,7 +20,7 @@
 }
 
 .text-gradient-magenta {
-  background: linear-gradient(135deg, #ffffff 30%, #d946ef 100%);
+  background: linear-gradient(135deg, #ffffff 30%, #7dd3fc 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -32,9 +32,9 @@
   top: -150px;
   left: 50%;
   transform: translateX(-50%);
-  width: 700px;
-  height: 500px;
-  background: radial-gradient(circle, rgba(0, 240, 255, 0.12) 0%, rgba(139, 92, 246, 0.08) 40%, transparent 70%);
+  width: 760px;
+  height: 520px;
+  background: radial-gradient(circle, rgba(24, 0, 173, 0.35) 0%, rgba(79, 107, 255, 0.14) 45%, transparent 72%);
   pointer-events: none;
   filter: blur(60px);
   z-index: var(--z-background);
@@ -44,9 +44,9 @@
   position: absolute;
   top: 40%;
   right: -100px;
-  width: 450px;
-  height: 450px;
-  background: radial-gradient(circle, rgba(217, 70, 239, 0.1) 0%, rgba(139, 92, 246, 0.04) 50%, transparent 70%);
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.14) 0%, rgba(24, 0, 173, 0.16) 50%, transparent 72%);
   pointer-events: none;
   filter: blur(80px);
   z-index: var(--z-background);

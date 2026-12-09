@@ -1,13 +1,87 @@
 .heroSection {
   position: relative;
-  padding: var(--space-16) 0 var(--space-20);
+  padding: 1.5rem 0 var(--space-12);
   overflow: hidden;
 }
 
 @media (min-width: 1024px) {
   .heroSection {
-    padding: var(--space-24) 0 var(--space-28);
+    padding: 2rem 0 var(--space-16);
   }
+}
+
+/* Architectural त्रिSHAAN Background Watermark */
+.watermarkLayer {
+  position: absolute;
+  top: 0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 80rem;
+  padding: 0 var(--space-4);
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+@media (min-width: 768px) {
+  .watermarkLayer {
+    top: 1rem;
+    padding: 0 var(--space-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  .watermarkLayer {
+    top: 1rem;
+    padding: 0 var(--space-8);
+  }
+}
+
+.watermarkLockup {
+  display: inline-flex;
+  align-items: baseline;
+  padding: 0.5rem 0.75rem;
+  font-size: 72px;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  color: rgba(96, 165, 250, 0.08);
+  -webkit-text-stroke: 1.25px rgba(96, 165, 250, 0.22);
+  paint-order: stroke fill;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 55%, transparent 100%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 55%, transparent 100%);
+  white-space: nowrap;
+}
+
+@media (min-width: 640px) {
+  .watermarkLockup {
+    font-size: 100px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .watermarkLockup {
+    font-size: 125px;
+  }
+}
+
+.watermarkDevanagari {
+  font-family: var(--font-family-devanagari);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.watermarkLatin {
+  font-family: var(--font-family-logotype);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.heroForeground {
+  position: relative;
+  z-index: 10;
 }
 
 .heroGrid {
@@ -27,7 +101,13 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
-  z-index: 2;
+  position: relative;
+  z-index: 10;
+}
+
+.heroShieldWrap {
+  position: relative;
+  z-index: 10;
 }
 
 .eyebrowRow {
@@ -40,16 +120,17 @@
   font-family: var(--font-family-display);
   font-size: clamp(2.5rem, 5.2vw, 4.25rem);
   font-weight: 800;
-  line-height: 1.08;
-  letter-spacing: var(--letter-spacing-tighter);
-  color: #ffffff;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: #f8fafc;
 }
 
 .subheading {
-  font-size: clamp(1.05rem, 2vw, 1.25rem);
-  color: var(--color-text-secondary);
-  line-height: var(--line-height-relaxed);
-  max-width: 620px;
+  font-family: var(--font-family-sans);
+  font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+  color: #94a3b8;
+  line-height: 1.65;
+  max-width: 600px;
 }
 
 .actions {
@@ -63,16 +144,21 @@
 .quotesRow {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-6);
-  padding: var(--space-4) 0 0;
-  border-top: 1px solid var(--color-border-subtle);
-  margin-top: var(--space-4);
+  align-items: center;
+  gap: var(--space-4) var(--space-8);
+  padding: var(--space-4) var(--space-5);
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(15, 23, 42, 0.35);
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+  margin-top: var(--space-3);
 }
 
 .quoteItem {
   font-family: var(--font-family-mono);
-  font-size: var(--font-size-xs);
-  color: var(--color-text-muted);
+  font-style: italic;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: #94a3b8;
   display: flex;
   align-items: center;
   gap: var(--space-2);
@@ -82,6 +168,7 @@
   width: 5px;
   height: 5px;
   border-radius: var(--radius-full);
-  background: var(--color-accent-cyan);
-  box-shadow: 0 0 6px var(--color-accent-cyan);
+  background: rgba(59, 130, 246, 0.85);
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.5);
+  flex-shrink: 0;
 }

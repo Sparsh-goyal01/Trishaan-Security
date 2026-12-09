@@ -41,13 +41,13 @@
   font-family: var(--font-family-mono);
   font-size: var(--font-size-2xl);
   font-weight: 700;
-  color: var(--color-accent-cyan);
-  text-shadow: 0 0 12px rgba(0, 240, 255, 0.4);
+  color: var(--color-accent-cyan-light);
+  text-shadow: 0 0 14px rgba(79, 107, 255, 0.45);
 }
 
 .stepNumberMagenta {
   color: var(--color-accent-magenta-light);
-  text-shadow: 0 0 12px rgba(217, 70, 239, 0.4);
+  text-shadow: 0 0 14px rgba(56, 189, 248, 0.4);
 }
 
 .stepTagline {

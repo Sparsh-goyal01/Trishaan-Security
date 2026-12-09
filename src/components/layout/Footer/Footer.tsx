@@ -21,9 +21,20 @@ export const Footer: React.FC = () => {
             {/* Brand Summary */}
             <div className={styles.brandInfo}>
               <div className={styles.brandHeader}>
-                <span className={styles.brandName}>
-                  TRISHAAN <span className={styles.brandNameAccent}>SECURITY</span>
-                </span>
+                <div className={styles.brandLogo}>
+                  <img
+                    src="/trishaan-mark.png"
+                    alt="Trishaan Security Emblem"
+                    className={styles.brandLogoImg}
+                  />
+                </div>
+                <div className={styles.brandTitleGroup}>
+                  <span className={styles.brandName}>
+                    <span className={styles.brandNamePrimary}>TRISHAAN</span>
+                    <span className={styles.brandNameAccent}>SECURITY</span>
+                  </span>
+                  <span className={styles.brandMotto}>SECURE WHAT MATTERS.</span>
+                </div>
               </div>
               <p className={styles.brandTagline}>{company.subheading}</p>
             </div>
