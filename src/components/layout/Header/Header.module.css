@@ -21,6 +21,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.5rem;
   min-height: 44px;
 }
 
@@ -28,16 +29,25 @@
 .brand {
   display: flex;
   align-items: center;
-  gap: 0.875rem;
+  gap: 0.6rem;
+  min-width: 0;
+  flex: 1;
   text-decoration: none;
   color: var(--color-text-primary);
   user-select: none;
 }
 
+@media (min-width: 640px) {
+  .brand {
+    gap: 0.875rem;
+    flex: initial;
+  }
+}
+
 .brandLogo {
-  width: 36px;
-  height: 36px;
-  padding: 5px;
+  width: 32px;
+  height: 32px;
+  padding: 4px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -48,6 +58,14 @@
   overflow: hidden;
   flex-shrink: 0;
   transition: all var(--duration-fast) var(--ease-standard);
+}
+
+@media (min-width: 640px) {
+  .brandLogo {
+    width: 36px;
+    height: 36px;
+    padding: 5px;
+  }
 }
 
 .brand:hover .brandLogo {
@@ -67,21 +85,23 @@
   display: flex;
   flex-direction: column;
   gap: 0;
+  min-width: 0;
 }
 
 .brandName {
   display: flex;
   align-items: baseline;
-  gap: 0.45rem;
+  gap: 0.32rem;
   line-height: 1.1;
+  white-space: nowrap;
 }
 
 .brandNamePrimary {
   font-family: var(--font-family-logotype);
-  font-size: 20px;
+  font-size: clamp(11.5px, 3.3vw, 20px);
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
+  letter-spacing: clamp(0.05em, 0.85vw, 0.14em);
   background: linear-gradient(to bottom, #ffffff 0%, #f1f5f9 50%, #94a3b8 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -91,21 +111,43 @@
 
 .brandNameAccent {
   font-family: var(--font-family-logotype);
-  font-size: 19px;
+  font-size: clamp(11px, 3.15vw, 19px);
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.16em;
+  letter-spacing: clamp(0.06em, 0.95vw, 0.16em);
   color: #60a5fa;
 }
 
 .brandSub {
   font-family: var(--font-family-mono);
-  font-size: 9.5px;
+  font-size: clamp(7.5px, 2.15vw, 9.5px);
   font-weight: 500;
-  letter-spacing: 0.26em;
+  letter-spacing: clamp(0.14em, 0.65vw, 0.26em);
   text-transform: uppercase;
   color: #94a3b8;
   margin-top: 2px;
+  white-space: nowrap;
+}
+
+@media (min-width: 640px) {
+  .brandName {
+    gap: 0.45rem;
+  }
+
+  .brandNamePrimary {
+    font-size: 20px;
+    letter-spacing: 0.14em;
+  }
+
+  .brandNameAccent {
+    font-size: 19px;
+    letter-spacing: 0.16em;
+  }
+
+  .brandSub {
+    font-size: 9.5px;
+    letter-spacing: 0.26em;
+  }
 }
 
 /* Desktop Navigation */
@@ -166,14 +208,22 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--color-border-subtle);
   background: var(--color-bg-surface-elevated);
   color: var(--color-text-primary);
   cursor: pointer;
   transition: all var(--duration-fast) var(--ease-standard);
+}
+
+@media (min-width: 480px) {
+  .mobileMenuToggle {
+    width: 44px;
+    height: 44px;
+  }
 }
 
 .mobileMenuToggle:hover {
@@ -231,8 +281,19 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.5rem;
   padding-bottom: var(--space-6);
   border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.mobileDrawerHeader .brandNamePrimary {
+  font-size: 12.5px;
+  letter-spacing: 0.07em;
+}
+
+.mobileDrawerHeader .brandNameAccent {
+  font-size: 12px;
+  letter-spacing: 0.08em;
 }
 
 .mobileNavLinks {

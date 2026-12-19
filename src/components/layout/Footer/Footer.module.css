@@ -71,16 +71,17 @@
 .brandName {
   display: flex;
   align-items: baseline;
-  gap: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.5rem;
   line-height: 1.15;
 }
 
 .brandNamePrimary {
   font-family: var(--font-family-logotype);
-  font-size: 1.35rem;
+  font-size: clamp(1.05rem, 4.2vw, 1.35rem);
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
+  letter-spacing: clamp(0.08em, 1vw, 0.14em);
   background: linear-gradient(to bottom, #ffffff 0%, #f1f5f9 50%, #94a3b8 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -90,10 +91,10 @@
 
 .brandNameAccent {
   font-family: var(--font-family-logotype);
-  font-size: 1.28rem;
+  font-size: clamp(1rem, 4vw, 1.28rem);
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.16em;
+  letter-spacing: clamp(0.09em, 1.1vw, 0.16em);
   color: #60a5fa;
 }
 

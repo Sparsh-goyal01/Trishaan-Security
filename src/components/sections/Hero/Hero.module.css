@@ -13,7 +13,7 @@
 /* Architectural त्रिSHAAN Background Watermark */
 .watermarkLayer {
   position: absolute;
-  top: 0.5rem;
+  top: 2.25rem;
   left: 50%;
   transform: translateX(-50%);
   width: 100%;
@@ -26,9 +26,9 @@
   z-index: 0;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 640px) {
   .watermarkLayer {
-    top: 1rem;
+    top: 1.5rem;
     padding: 0 var(--space-6);
   }
 }
@@ -43,8 +43,8 @@
 .watermarkLockup {
   display: inline-flex;
   align-items: baseline;
-  padding: 0.5rem 0.75rem;
-  font-size: 72px;
+  padding: 0.5rem 0.5rem;
+  font-size: clamp(36px, 11vw, 68px);
   line-height: 1.25;
   letter-spacing: -0.025em;
   color: rgba(96, 165, 250, 0.08);
@@ -57,13 +57,14 @@
 
 @media (min-width: 640px) {
   .watermarkLockup {
-    font-size: 100px;
+    padding: 0.5rem 0.75rem;
+    font-size: clamp(68px, 11vw, 100px);
   }
 }
 
 @media (min-width: 1024px) {
   .watermarkLockup {
-    font-size: 125px;
+    font-size: clamp(104px, 10.8vw, 125px);
   }
 }
 
