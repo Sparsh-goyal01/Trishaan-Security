@@ -9,16 +9,23 @@ import { Industries } from "./components/sections/Industries/Industries";
 import { Approach } from "./components/sections/Approach/Approach";
 import { ClosingCta } from "./components/sections/ClosingCta/ClosingCta";
 import { Contact } from "./components/sections/Contact/Contact";
+import { ReviewsSlideBar } from "./components/reviews/ReviewsSlideBar";
 
 export const App: React.FC = () => {
   const [selectedService, setSelectedService] = useState<string>("");
+  const [isReviewsOpen, setIsReviewsOpen] = useState<boolean>(false);
 
   const handleSelectService = (serviceTitle: string) => {
     setSelectedService(serviceTitle);
   };
 
   return (
-    <div className={`cyber-grid-bg ${styles.pageWrapper}`}>
+    <>
+      <div
+        className={`cyber-grid-bg ${styles.pageWrapper} ${
+          isReviewsOpen ? styles.pageWrapperShifted : ""
+        }`}
+      >
       {/* Ambient Cyber Lighting Blobs */}
       <div className="ambient-glow-top" aria-hidden="true" />
       <div className="ambient-glow-side" aria-hidden="true" />
@@ -60,9 +67,17 @@ export const App: React.FC = () => {
         <Contact key={selectedService || "default"} preselectedService={selectedService} />
       </main>
 
-      {/* Global Semantic Footer */}
-      <Footer />
-    </div>
+        {/* Global Semantic Footer */}
+        <Footer />
+      </div>
+
+      {/* Right-Edge Client Reviews Slide Bar */}
+      <ReviewsSlideBar
+        isOpen={isReviewsOpen}
+        onOpen={() => setIsReviewsOpen(true)}
+        onClose={() => setIsReviewsOpen(false)}
+      />
+    </>
   );
 };
 

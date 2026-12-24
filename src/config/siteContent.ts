@@ -45,6 +45,18 @@ export interface ApproachStep {
   description: string;
 }
 
+export interface ReviewItem {
+  id: string;
+  reviewerName: string;
+  initials: string;
+  role: string;
+  organization: string;
+  rating: 1 | 2 | 3 | 4 | 5;
+  service: string;
+  comment: string;
+  dateLabel: string;
+}
+
 export interface ContactChannelConfig {
   /** Official public business email (e.g. 'contact@trishaansecurity.com'). Set to null until verified. */
   email: string | null;
@@ -136,6 +148,12 @@ export interface SiteConfiguration {
   };
   labels: {
     floatingTags: string[];
+  };
+  reviews: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    items: ReviewItem[];
   };
 }
 
@@ -343,6 +361,98 @@ export const siteConfig: SiteConfiguration = {
       "Risk Visibility",
       "Security Readiness",
       "Digital Resilience",
+    ],
+  },
+
+  reviews: {
+    eyebrow: "CLIENT FEEDBACK ",
+    title: "Client Perspectives",
+    subtitle: "Illustrative feedback across assessments, awareness training, and practical cyber consulting.",
+    items: [
+      {
+        id: "rev-rajeshwari",
+        reviewerName: "Vikram Rathore",
+        initials: "VR",
+        role: "Operations Director",
+        organization: "Rajeshwari Marbles & Granites",
+        rating: 5,
+        service: "Digital Security",
+        comment:
+          "Trishaan Security explained our office network and billing system risks in plain language without overwhelming technical jargon. Their step-by-step backup and access hardening gave our team real peace of mind.",
+        dateLabel: "2 weeks ago",
+      },
+      {
+        id: "rev-academy",
+        reviewerName: "Dr. Sunita Sharma",
+        initials: "SS",
+        role: "Principal",
+        organization: "Vidya Bharti Senior Secondary School",
+        rating: 5,
+        service: "Cybersecurity Awareness",
+        comment:
+          "The phishing and social-engineering awareness session was engaging and directly relevant for our teachers and office staff. Everyone left knowing how to spot fake payment links and suspicious emails.",
+        dateLabel: "1 month ago",
+      },
+      {
+        id: "rev-aravalli",
+        reviewerName: "Manish Agarwal",
+        initials: "MA",
+        role: "Plant IT Coordinator",
+        organization: "Aravalli Precision Components",
+        rating: 4,
+        service: "Security Assessments",
+        comment:
+          "Very thorough baseline vulnerability review and practical remediation checklist. Coordinating the follow-up walkthrough took a few extra days around our factory shift schedule, but the final guidance was spot-on.",
+        dateLabel: "1 month ago",
+      },
+      {
+        id: "rev-mehta",
+        reviewerName: "CA Rohit Mehta",
+        initials: "RM",
+        role: "Managing Partner",
+        organization: "Mehta & Associates",
+        rating: 5,
+        service: "Security Consulting",
+        comment:
+          "We needed practical client-data protection without enterprise overhead. They helped prioritize MFA, device encryption, and document-sharing controls in a clear, realistic roadmap.",
+        dateLabel: "2 months ago",
+      },
+      {
+        id: "rev-diagnostic",
+        reviewerName: "Neha Kulkarni",
+        initials: "NK",
+        role: "Clinic Administrator",
+        organization: "Suryodaya Diagnostic Centre",
+        rating: 3,
+        service: "Security Consulting",
+        comment:
+          "Polite team and sensible baseline security recommendations. We wished ready-to-use policy templates were included upfront, though they did walk us through customizing the core policies on a call.",
+        dateLabel: "2 months ago",
+      },
+      {
+        id: "rev-navrang",
+        reviewerName: "Harshvardhan Jain",
+        initials: "HJ",
+        role: "Founder",
+        organization: "Navrang Textiles Pvt. Ltd.",
+        rating: 5,
+        service: "Cybersecurity Awareness",
+        comment:
+          "After a near-miss vendor invoice spoofing attempt, Trishaan helped us tighten email authentication and train our accounts staff on verification checks. Fast, grounded, and practical.",
+        dateLabel: "3 months ago",
+      },
+      {
+        id: "rev-logistics",
+        reviewerName: "Deepak Choudhary",
+        initials: "DC",
+        role: "Operations Lead",
+        organization: "Kishangarh Freight & Logistics",
+        rating: 4,
+        service: "Security Assessments",
+        comment:
+          "Identified several overlooked gaps in our shared office Wi-Fi and router setup. Two sections of the initial write-up felt slightly technical at first, but their team translated everything into a clear action list.",
+        dateLabel: "3 months ago",
+      },
     ],
   },
 };

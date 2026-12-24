@@ -5,6 +5,21 @@
   position: relative;
   overflow-x: hidden;
   background-color: var(--color-bg-base);
+  transform-origin: center left;
+  transition: transform 420ms var(--ease-standard), filter 420ms var(--ease-standard);
+}
+
+.pageWrapperShifted {
+  transform: translateX(-36px) scale(0.985);
+  filter: brightness(0.72);
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (min-width: 768px) {
+  .pageWrapperShifted {
+    transform: translateX(-96px) scale(0.982);
+  }
 }
 
 .mainContent {
